@@ -15,36 +15,40 @@
   <title>sean-otoole</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="profile_pic_icon.png" type="image/x-icon">
+  <meta name="description" content="Computational biologist and systems neuroscientist in Basel, specializing in single-cell and spatial transcriptomics and proteomics.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sean O'Toole | Computational Biologist">
+  <meta property="og:description" content="Computational biologist and systems neuroscientist in Basel, specializing in single-cell and spatial transcriptomics and proteomics.">
+  <meta property="og:url" content="https://sean-otoole.github.io/">
+  <meta property="og:image" content="https://sean-otoole.github.io/img/profile_pic_2026.jpg">
+  <script>
+    try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) { }
+  </script>
   <link rel="stylesheet" href="css/main.bundle.css">
+  <link rel="stylesheet" href="css/custom.css">
   <script src="https://kit.fontawesome.com/aae6acf508.js" crossorigin="anonymous"></script>
 </head>
 
-<body>
+<body id="top">
   <nav class="navbar is-primary" role="navigation" aria-label="main navigation">
     <div class="navbar-brand">
-      <div class="navbar-item is-hidden-desktop">
-        <a href="https://github.com/sean-otoole" class="icon is-large has-text-light">
-          <i class="fab fa-2x fa-github"></i>
-        </a>
-      </div>
-      <div class="navbar-item is-hidden-desktop">
-        <a href="https://scholar.google.com/citations?user=KXvfb1kAAAAJ&hl=en" class="icon is-large has-text-light">
-          <i class="fas fa-2x fa-microscope"></i>
-        </a>
-      </div>
+      <a class="navbar-item" href="#top">Sean O'Toole</a>
+      <button type="button" class="navbar-item theme-toggle">Dark mode</button>
+      <button type="button" class="navbar-burger" aria-label="menu" aria-expanded="false" aria-controls="main-menu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
     </div>
-    <div class="navbar-menu">
+    <div class="navbar-menu" id="main-menu">
       <div class="navbar-end">
-        <div class="navbar-item">
-          <a href="https://github.com/sean-otoole" class="icon is-large has-text-light">
-            <i class="fab fa-2x fa-github"></i>
-          </a>
-        </div>
-        <div class="navbar-item">
-          <a href="https://scholar.google.com/citations?user=KXvfb1kAAAAJ&hl=en" class="icon is-large has-text-light">
-            <i class="fas fa-2x fa-microscope"></i>
-          </a>
-        </div>
+        <a class="navbar-item" href="#about">About</a>
+        <a class="navbar-item" href="#experience">Experience</a>
+        <a class="navbar-item" href="#projects">Projects</a>
+        <a class="navbar-item" href="#education">Education</a>
+        <a class="navbar-item" href="#publications">Publications</a>
+        <a class="navbar-item" href="#talks">Talks</a>
+        <a class="navbar-item" href="#contact">Contact</a>
       </div>
     </div>
   </nav>
@@ -55,7 +59,7 @@
         <div class="level">
           <div class="level-item has-text-centered">
             <figure class="image is-128x128">
-              <img class="is-rounded" src="img/profile_pic_2026.jpg">
+              <img class="is-rounded" src="img/profile_pic_2026.jpg" alt="Portrait of Sean O'Toole">
             </figure>
           </div>
         </div>
@@ -67,18 +71,20 @@
             <h2 class="subtitle">
               Systems Neuroscientist and Computational Biologist, Basel, CH
             </h2>
-            <!-- <p>
-              <a href="docs/resume.txt" class="icon has-text-light">
-                <i class="fas fa-file-word"></i> <strong>Resume</strong>
-              </a>
-            </p> -->
+            <p class="hero-pitch">Single-cell and spatial omics, from bench to pipeline</p>
+            <div class="buttons is-centered">
+              <a class="button" href="https://github.com/sean-otoole"><span class="icon"><i class="fab fa-github"></i></span><span>GitHub</span></a>
+              <a class="button" href="https://www.linkedin.com/in/sean-otoole-computational-biologist/"><span class="icon"><i class="fab fa-linkedin-in"></i></span><span>LinkedIn</span></a>
+              <a class="button" href="https://scholar.google.com/citations?user=KXvfb1kAAAAJ&hl=en"><span class="icon"><i class="fas fa-microscope"></i></span><span>Publications</span></a>
+              <a class="button" href="mailto:sean.otoole.bio@gmail.com"><span class="icon"><i class="fas fa-envelope"></i></span><span>Email</span></a>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="about">
     <div class="container">
       <h1 class="title">About Me</h1>
       <hr />
@@ -87,7 +93,7 @@
       </p>
     </div>
   </section>
-  <section class="section">
+  <section class="section" id="experience">
     <div class="container">
       <h1 class="title">Experience</h1>
       <hr />
@@ -96,7 +102,7 @@
           <div class="media">
             <div class="media-left">
               <figure class="image is-48x48">
-                <img src="img/lucid_analytics_logo.png" alt="Placeholder image">
+                <img src="img/lucid_analytics_logo.png" alt="Lucid Analytics logo">
               </figure>
             </div>
             <div class="media-content">
@@ -138,7 +144,7 @@
           <div class="media">
             <div class="media-left">
               <figure class="image is-48x48">
-                <img src="img/sib_swiss_institute_of_bioinformatics_logo.jpg" alt="Placeholder image">
+                <img src="img/sib_swiss_institute_of_bioinformatics_logo.jpg" alt="Swiss Institute of Bioinformatics logo">
               </figure>
             </div>
             <div class="media-content">
@@ -148,8 +154,8 @@
             </div>
           </div>
           <div class="content">
-            <p>Working alongside the Translational Data Science facility I utlized data science, and bioinformatics
-              to examine patient derived datasets to extract valuable biological insights.</p>
+            <p>Working alongside the Translational Data Science facility, I utilized data science and bioinformatics
+              to examine patient-derived datasets to extract valuable biological insights.</p>
             <ul>
               <li>Collaborated with oncologists and bioinformaticians to analyze spatial transcriptomics data from
                 breast cancer patients, identifying B cell subtype shifts between pre- and postmenopausal tissues that
@@ -162,9 +168,6 @@
                 TensorFlow, differential expression analysis, and particle swarm optimization to predict patient
                 outcomes from bulk and single-cell RNA-seq data, accelerating analytical workflows for clinical
                 collaborators working with human patient data.</li>
-              <li>Collaborated with oncologists and bioinformaticians to analyze spatial transcriptomics data from
-                breast cancer patients, identifying B cell subtype shifts between pre- and postmenopausal tissues that
-                likely contribute to differences in tumor progression.</li>
             </ul>
             <div class="tags">
               <span class="tag">Deep Learning</span>
@@ -184,7 +187,7 @@
           <div class="media">
             <div class="media-left">
               <figure class="image is-48x48">
-                <img src="img/FMI-logo.png" alt="Placeholder image">
+                <img src="img/FMI-logo.png" alt="Friedrich Miescher Institute logo">
               </figure>
             </div>
             <div class="media-content">
@@ -216,7 +219,7 @@
                 student.</li>
             </ul>
             <div class="tags">
-              <span class="tag">Single-cell RNA-sequecing</span>
+              <span class="tag">Single-cell RNA-sequencing</span>
               <span class="tag">R</span>
               <span class="tag">Python</span>
               <span class="tag">LabVIEW</span>
@@ -230,10 +233,10 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="projects">
     <div class="container">
       <h1 class="title">Projects</h1>
-      <p style="color: red; font-weight: bold;">Click on the images below to learn more.</p>
+      <p>Select a project to learn more.</p>
       <hr />
       <div class="tile is-ancestor">
         <div class="tile is-vertical is-12">
@@ -242,7 +245,7 @@
               <article class="tile is-child notification">
                 <p class="subtitle">B Cell Subtypes in Pre- and Postmenopausal Breast Cancer Patients</p>
                 <figure class="image is-4by3">
-                  <img class="modal-trigger" data-target="project-1-modal" src="img/BRCA_2024.png">
+                  <img class="modal-trigger" role="button" tabindex="0" alt="View project: B Cell Subtypes in Pre- and Postmenopausal Breast Cancer Patients" data-target="project-1-modal" src="img/BRCA_2024.png">
                 </figure>
               </article>
             </div>
@@ -250,7 +253,7 @@
               <article class="tile is-child notification">
                 <p class="subtitle">Connecting computational roles to the transcriptome within neuronal cell types</p>
                 <figure class="image is-4by3">
-                  <img class="modal-trigger" data-target="project-2-modal" src="img/scell_cover.png">
+                  <img class="modal-trigger" role="button" tabindex="0" alt="View project: Connecting computational roles to the transcriptome within neuronal cell types" data-target="project-2-modal" src="img/scell_cover.png">
                 </figure>
               </article>
             </div>
@@ -258,7 +261,7 @@
               <article class="tile is-child notification">
                 <p class="subtitle">Neural activity patterns of cortical subtypes in awake behaving animals</p>
                 <figure class="image is-4by3">
-                  <img class="modal-trigger" data-target="project-3-modal" src="img/activity_cover.png">
+                  <img class="modal-trigger" role="button" tabindex="0" alt="View project: Neural activity patterns of cortical subtypes in awake behaving animals" data-target="project-3-modal" src="img/activity_cover.png">
                 </figure>
               </article>
             </div>
@@ -270,9 +273,9 @@
           <div class="tile">
             <div class="tile is-parent">
               <article class="tile is-child notification">
-                <p class="subtitle">Characterizing cell type specific AAV Expressions Patterns</p>
+                <p class="subtitle">Characterizing cell type specific AAV Expression Patterns</p>
                 <figure class="image is-4by3">
-                  <img class="modal-trigger" data-target="project-4-modal" src="img/aav_cover.png">
+                  <img class="modal-trigger" role="button" tabindex="0" alt="View project: Characterizing cell type specific AAV Expression Patterns" data-target="project-4-modal" src="img/aav_cover.png">
                 </figure>
               </article>
             </div>
@@ -280,7 +283,7 @@
               <article class="tile is-child notification">
                 <p class="subtitle">A Python Package for Predictive Modeling of Gene Expression Datasets</p>
                 <figure class="image is-4by3">
-                  <img class="modal-trigger" data-target="project-5-modal" src="img/ann_cover.png">
+                  <img class="modal-trigger" role="button" tabindex="0" alt="View project: A Python Package for Predictive Modeling of Gene Expression Datasets" data-target="project-5-modal" src="img/ann_cover.png">
                 </figure>
               </article>
             </div>
@@ -288,7 +291,7 @@
               <article class="tile is-child notification">
                 <p class="subtitle">Home Office Drug Design: an ongoing newsletter & personal project</p>
                 <figure class="image is-4by3">
-                  <img class="modal-trigger" data-target="project-6-modal" src="img/hodd.png">
+                  <img class="modal-trigger" role="button" tabindex="0" alt="View project: Home Office Drug Design: an ongoing newsletter & personal project" data-target="project-6-modal" src="img/hodd.png">
                 </figure>
               </article>
             </div>
@@ -298,7 +301,7 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="education">
     <div class="container">
       <h1 class="title">Education / Training</h1>
       <hr />
@@ -307,7 +310,7 @@
           <div class="media">
             <div class="media-left">
               <figure class="image is-48x48">
-                <img src="img/Brandeis_University_seal.png" alt="Placeholder image">
+                <img src="img/Brandeis_University_seal.png" alt="Brandeis University logo">
               </figure>
             </div>
             <div class="media-content">
@@ -317,7 +320,7 @@
           </div>
           <div class="content">
             As a doctoral student I examined the role of post-transcriptional (microRNAs) regulation in the development
-            of epilepsy as the maintenance of cellular identity in spinal cord neurons. You can <a
+            of epilepsy as well as the maintenance of cellular identity in spinal cord neurons. You can <a
               href="docs/OToole_Thesis.pdf" download>click here to download my thesis</a> and read more about my
             findings.
             <ul>
@@ -346,7 +349,7 @@
           <div class="media">
             <div class="media-left">
               <figure class="image is-48x48">
-                <img src="img/wpi_logo.png" alt="Placeholder image">
+                <img src="img/wpi_logo.png" alt="Worcester Polytechnic Institute logo">
               </figure>
             </div>
             <div class="media-content">
@@ -360,7 +363,7 @@
             <ul>
               <li>Identified key protein-protein interactions involved in neuronal migration and process outgrowth in C.
                 elegans using a yeast two-hybrid proteomics screen, advancing insights into neural development
-                mechanisms.</i></li>
+                mechanisms.</li>
               <li>Developed and led two undergraduate biology courses centered on analyzing primary research articles,
                 helping students build scientific reasoning and critical reading skills.</li>
             </ul>
@@ -375,7 +378,7 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="publications">
     <div class="container">
       <h1 class="title">Publications and Patent</h1>
       <hr />
@@ -449,9 +452,9 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="talks">
     <div class="container">
-      <h1 class="title">Noteable Talks</h1>
+      <h1 class="title">Notable Talks</h1>
       <hr />
       <img src="img/2023_cell_types_talk.png" alt="Me giving a talk about my postdoctoral work"
         style="width: 90.5%; height: auto; margin: 0 auto 20px; display: block;">
@@ -461,18 +464,18 @@
             <ul>
               <li>
                 <strong>Basel Neuroscience Workshop</strong> (2023, Basel, Switzerland): "Cell types diversity and their
-                functions" - <span style="color:#00d1b2;">Invited Speaker</span>
+                functions" - <span class="accent-text">Invited Speaker</span>
               </li>
               <li>
                 <strong>Sensation and Action</strong> (2023, Thun, Switzerland): Poster Presentation
               </li>
               <li>
                 <strong>Allen Institute Systems Neuroscience Journal Club</strong> (2022, Seattle, Washington): - <span
-                  style="color:#00d1b2;">Invited Speaker</span>
+                  class="accent-text">Invited Speaker</span>
               </li>
               <li>
                 <strong>Bernstein Satellite Workshop: Surprise in the brain: Theory and Experiments</strong> (2022,
-                Berlin, Germany): - <span style="color:#00d1b2;">Invited Speaker</span>
+                Berlin, Germany): - <span class="accent-text">Invited Speaker</span>
               </li>
               <li>
                 <strong>Friedrich Miescher Institute Annual Meeting</strong> (2022, Grindelwald, Switzerland): Poster
@@ -480,7 +483,7 @@
               </li>
               <li>
                 <strong>Giessbach Meeting of Swiss Neuroscience</strong> (2021, Giessbach, Switzerland): - <span
-                  style="color:#00d1b2;">Invited Speaker</span>
+                  class="accent-text">Invited Speaker</span>
               </li>
               <li>
                 <strong>Friedrich Miescher Institute Annual Meeting</strong> (2021, Basel, Switzerland): Poster
@@ -488,7 +491,7 @@
               </li>
               <li>
                 <strong>Giessbach Meeting of Swiss Neuroscience</strong> (2019, Giessbach, Switzerland): - <span
-                  style="color:#00d1b2;">Invited Speaker</span>
+                  class="accent-text">Invited Speaker</span>
               </li>
               <li>
                 <strong>Predictive Coding Meeting</strong> (2019, London, England): Poster Presentation
@@ -511,7 +514,7 @@
   </section>
 
 
-  <section class="section">
+  <section class="section" id="contact">
     <div class="container">
       <h1 class="title">Contact</h1>
       <hr />
@@ -656,7 +659,7 @@
             A fundamental question in systems neuroscience is how the brain processes information. One prominent theory
             suggests that the brain uses prediction errors to update its own internal representation of the world. These
             prediction errors can be either negative (something expected is missing) or positive (something surprising
-            happened), potentially corresponding to two distinct neuronal cell types. Here I set out to ask these
+            happened), potentially corresponding to two distinct neuronal cell types. Here I set out to ask whether these
             functional cell types correspond to transcriptionally defined cortical subtypes.
           </p>
 
@@ -813,7 +816,7 @@
           <div class="tags">
             <span class="tag">Python</span>
             <span class="tag">R</span>
-            <span class="tag">Differntial Expression</span>
+            <span class="tag">Differential Expression</span>
             <span class="tag">Image analysis</span>
             <span class="tag">NGS</span>
             <span class="tag">Histology</span>
@@ -853,7 +856,7 @@
           <br>
           <p>
             <strong>Goal:</strong>
-            In my work with the Swiss Institute of Bioinformatics, I was frequently training neural to predict patient
+            In my work with the Swiss Institute of Bioinformatics, I was frequently training neural networks to predict patient
             outcomes based on gene expression data sets. I was in need of a tool to rapidly test whether patient
             outcomes could be predicted from gene expression data. I developed a Python package that allows users to
             rapidly test whether gene expression data can be used to predict patient outcomes. The package is called
@@ -862,8 +865,8 @@
 
           <p>
             <strong>Method:</strong>
-            The packages integrates differential expression analysis, particle swarm optimization, data augmentation,
-            batch normalization, and multi-layered neural networks to make prediction about a target variable based on
+            The package integrates differential expression analysis, particle swarm optimization, data augmentation,
+            batch normalization, and multi-layered neural networks to make predictions about a target variable based on
             gene expression data sets.
           </p>
 
@@ -881,7 +884,7 @@
           <br>
           <div class="tags">
             <span class="tag">Neural networks</span>
-            <span class="tag">Tensor flow</span>
+            <span class="tag">TensorFlow</span>
             <span class="tag">Keras</span>
             <span class="tag">Machine learning</span>
             <span class="tag">NGS</span>
@@ -946,6 +949,7 @@
   </footer>
 
   <script src="js/bundle.js"></script>
+  <script src="js/custom.js"></script>
 </body>
 
 </html>
