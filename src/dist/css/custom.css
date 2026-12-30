@@ -71,6 +71,7 @@ hr { background-color: var(--border); }
 .hero.is-primary { background: linear-gradient(135deg, #3b423f 0%, #355a49 50%, #2e7d5b 100%); }
 .hero.is-primary .title, .hero.is-primary .subtitle { color: #fff; }
 .hero .image img { width: 128px; height: 128px; object-fit: cover; border: 3px solid rgba(255, 255, 255, .85); }
+.hero.is-primary .title + .subtitle { margin-top: -.5rem; }
 .hero-pitch { margin-bottom: 1.5rem; font-size: 1.25rem; color: #eaf6f0; }
 .hero .buttons .button { border-color: rgba(255, 255, 255, .7); background: transparent; color: #fff; }
 .hero .buttons .button:hover, .hero .buttons .button:focus { background: #fff; color: #2e7d5b; }
