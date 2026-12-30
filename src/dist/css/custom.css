@@ -6,8 +6,8 @@
   --text: #434a46;
   --heading: #262c29;
   --border: #dbe0dd;
-  --accent: #1f6045;
-  --accent-hover: #143f2e;
+  --accent: #2a7a57;
+  --accent-hover: #1f6045;
   --shadow: 0 2px 10px rgba(20, 30, 25, .12);
 }
 
@@ -57,7 +57,7 @@ hr { background-color: var(--border); }
 .navbar.is-primary .navbar-brand .navbar-item { font-weight: 700; }
 .navbar.is-primary a.navbar-item:hover,
 .navbar.is-primary a.navbar-item:focus,
-.navbar.is-primary a.navbar-item.is-current { background-color: #1f4d3a; color: #fff; }
+.navbar.is-primary a.navbar-item.is-current { background-color: #2e7d5b; color: #fff; }
 .theme-toggle {
   border: 0;
   background: transparent;
@@ -68,12 +68,12 @@ hr { background-color: var(--border); }
 .navbar-brand .theme-toggle + .navbar-burger { margin-left: 0; }
 
 /* Hero */
-.hero.is-primary { background: linear-gradient(135deg, #3b423f 0%, #2d3f37 50%, #1a4431 100%); }
+.hero.is-primary { background: linear-gradient(135deg, #3b423f 0%, #355a49 50%, #2e7d5b 100%); }
 .hero.is-primary .title, .hero.is-primary .subtitle { color: #fff; }
 .hero .image img { width: 128px; height: 128px; object-fit: cover; border: 3px solid rgba(255, 255, 255, .85); }
-.hero-pitch { margin-bottom: 1.5rem; font-size: 1.25rem; color: #cfe5da; }
+.hero-pitch { margin-bottom: 1.5rem; font-size: 1.25rem; color: #eaf6f0; }
 .hero .buttons .button { border-color: rgba(255, 255, 255, .7); background: transparent; color: #fff; }
-.hero .buttons .button:hover, .hero .buttons .button:focus { background: #fff; color: #1a4431; }
+.hero .buttons .button:hover, .hero .buttons .button:focus { background: #fff; color: #2e7d5b; }
 
 /* Cards and tags */
 .card { background-color: var(--surface); color: var(--text); box-shadow: var(--shadow); }
@@ -105,7 +105,7 @@ hr { background-color: var(--border); }
   position: absolute;
   inset: auto 0 0;
   padding: .6rem;
-  background: rgba(26, 68, 49, .93);
+  background: rgba(46, 125, 91, .95);
   color: #fff;
   font-weight: 700;
   text-align: center;
@@ -131,8 +131,8 @@ hr { background-color: var(--border); }
 .modal-card-body { background-color: var(--surface); color: var(--text); }
 .modal-card .carousel .image { background: #fff; }
 :root[data-theme="dark"] .flickity-page-dots .dot { background: #fff; }
-.button.is-success, .button.is-success:hover, .button.is-success:focus { background-color: #1f6045; color: #fff; }
-.button.is-success:hover { background-color: #143f2e; }
+.button.is-success, .button.is-success:hover, .button.is-success:focus { background-color: #2a7a57; color: #fff; }
+.button.is-success:hover { background-color: #1f6045; }
 .footer { background-color: var(--muted-bg); }
 .footer .has-text-primary, .footer .has-text-primary strong { color: var(--accent) !important; }
 
