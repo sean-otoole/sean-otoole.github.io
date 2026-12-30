@@ -68,7 +68,7 @@ hr { background-color: var(--border); }
 .navbar-brand .theme-toggle + .navbar-burger { margin-left: 0; }
 
 /* Hero */
-.hero.is-primary { background: linear-gradient(135deg, #3b423f 0%, #355a49 50%, #2e7d5b 100%); }
+.hero.is-primary { background: linear-gradient(135deg, #5f6b66 0%, #46705d 50%, #2e7d5b 100%); }
 .hero.is-primary .title, .hero.is-primary .subtitle { color: #fff; }
 .hero .image img { width: 128px; height: 128px; object-fit: cover; border: 3px solid rgba(255, 255, 255, .85); }
 .hero.is-primary .title + .subtitle { margin-top: -.5rem; }
