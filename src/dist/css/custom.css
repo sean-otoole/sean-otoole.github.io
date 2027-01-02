@@ -101,8 +101,6 @@ hr { background-color: var(--border); }
 }
 #projects .notification .image { overflow: hidden; border-radius: 4px; background: #fff; }
 #projects .modal-trigger { transition: transform .35s ease; }
-/* Square cover in a 4:3 frame: crop from the bottom so the title stays whole */
-#projects [data-target="project-6-modal"] { object-fit: cover; object-position: top; }
 #projects .notification .image::after {
   content: "View project";
   position: absolute;
